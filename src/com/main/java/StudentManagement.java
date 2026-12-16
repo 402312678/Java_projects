@@ -19,7 +19,30 @@ public class StudentManagement {
         this.modules=modules;
     }
 
+    int menu=0;
+    switch(menu){
+        case 1: Add(); break;
+        case 2: Delete(); break;
+        case 3: Exit(); break;
+        default:
+            System.out.println("please put in the valid option!!");
+
+    }
+    public void Add(){
+        if(){
+         ;
+        }
+    }
+    public void Delete(){}
+    public void Exit(){}
+    public void Update(){}
+    public void ViewDetails(){}
+
     public void main(){
 
+    }
+
+    public int getMenu() {
+        return menu;
     }
 }
