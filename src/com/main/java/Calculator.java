@@ -2,7 +2,9 @@ import java.util.Scanner;
 
 public class Calculator {
 
+    public void srqt(){
 
+    }
     public void main(String[] args) {
         /**
          * create a calculator from scratch and add any features relayed to it in the future
@@ -18,6 +20,7 @@ public class Calculator {
         int x= scan.nextInt();
         System.out.println("please insert the first number:");
         int y= scan.nextInt();
+        int result=0;
         System.out.println("Please insert the second number");
         if(operator=='+'){
             return x+y;
